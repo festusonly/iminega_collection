@@ -216,6 +216,20 @@
                 hamburger.classList.remove('active');
             }
         });
+
+        // Make CTA buttons clickable
+        const buttons = document.querySelectorAll('.cta-group .btn');
+        buttons.forEach(button => {
+            button.addEventListener('click', () => {
+                if (button.textContent.includes('Explore the Collection')) {
+                    document.getElementById('collection').scrollIntoView({ behavior: 'smooth' });
+                } else if (button.textContent.includes('Our Story')) {
+                    document.getElementById('story').scrollIntoView({ behavior: 'smooth' });
+                } else if (button.textContent.includes('Shop the Collection')) {
+                    document.getElementById('collection').scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
     </script>
 </body>
 </html>
